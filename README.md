@@ -92,16 +92,31 @@ Open the `android` project folder in Android Studio, or build from the command l
 
 ### Signing
 
-The release keystore and its credentials are **never committed**. To produce a signed release build, create `keystore.properties` in the project root:
+The release keystore and its credentials are **never committed** — `.gitignore` blocks `*.jks`, `*.keystore`, and `keystore.properties` at any depth.
+
+The Gradle root project is the `android/` folder (where `settings.gradle.kts` lives), so the file must be created at **`android/keystore.properties`** — not at the repository root — and every path inside it is resolved relative to `android/`:
 
 ```properties
-storeFile=keystore/release.jks
+storeFile=keystore/release.jks   # → android/keystore/release.jks
 storePassword=********
 keyAlias=********
 keyPassword=********
 ```
 
-Without this file the project still compiles, but the output APK is unsigned. **Back up the keystore separately** — losing it means you can no longer update the app for existing users.
+Start from the committed template, which contains placeholders only:
+
+```bash
+cp android/keystore.properties.example android/keystore.properties
+```
+
+Verify it is ignored before committing anything:
+
+```bash
+git check-ignore -v android/keystore.properties
+# → .gitignore:12:keystore.properties	android/keystore.properties
+```
+
+Without this file the project still compiles, but the release APK is unsigned. **Back up the keystore separately** — losing it means you can no longer update the app for existing users.
 
 ### Download
 
@@ -202,16 +217,31 @@ cd oil-tracker-android
 
 ### التوقيع
 
-ملف التوقيع وكلماته **لا تُرفع إلى المستودع أبداً**. لإنتاج نسخة إصدار موقّعة، أنشئ ملف `keystore.properties` في جذر المشروع:
+ملف التوقيع وكلماته **لا تُرفع إلى المستودع أبداً** — يمنع `.gitignore` الملفات `*.jks` و`*.keystore` و`keystore.properties` في أي مستوى من الشجرة.
+
+جذر مشروع Gradle هو مجلد `android/` (حيث يوجد `settings.gradle.kts`)، لذلك يُنشأ الملف في المسار **`android/keystore.properties`** — وليس في جذر المستودع — وكل مسار داخله يُحسب نسبةً إلى `android/`:
 
 ```properties
-storeFile=keystore/release.jks
+storeFile=keystore/release.jks   # → android/keystore/release.jks
 storePassword=********
 keyAlias=********
 keyPassword=********
 ```
 
-بدون هذا الملف يُبنى المشروع بنجاح لكن الملف الناتج غير موقّع. **احتفظ بنسخة احتياطية منفصلة من مفتاح التوقيع** — فضياعه يعني عدم قدرتك على تحديث التطبيق لمستخدميه الحاليين.
+ابدأ من القالب المضمَّن في المستودع (قيم وهمية فقط):
+
+```bash
+cp android/keystore.properties.example android/keystore.properties
+```
+
+وتحقّق من أنه مستثنى قبل أي commit:
+
+```bash
+git check-ignore -v android/keystore.properties
+# → .gitignore:12:keystore.properties	android/keystore.properties
+```
+
+بدون هذا الملف يُبنى المشروع بنجاح لكن ملف APK الناتج غير موقّع. **احتفظ بنسخة احتياطية منفصلة من مفتاح التوقيع** — فضياعه يعني عدم قدرتك على تحديث التطبيق لمستخدميه الحاليين.
 
 ### التحميل
 
