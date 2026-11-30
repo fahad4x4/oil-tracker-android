@@ -21,7 +21,7 @@
 
 **Oil Tracker** (Arabic name: مراقب الزيت) keeps a complete maintenance log for a vehicle: oil change intervals, repair costs, and cost-per-kilometer statistics. It is built entirely offline — no accounts, no network permission, no analytics. All data lives in a local Room database on the device.
 
-| | |
+| Field | Value |
 |---|---|
 | **Package** | `com.oiltracker.app` |
 | **Version** | 2.2.0 (versionCode 4) |
@@ -126,7 +126,7 @@ All rights reserved. The source is published for reference and review only; redi
 
 **مراقب الزيت** تطبيق أندرويد أصلي يحفظ سجلاً كاملاً لصيانة السيارة: فواصل تغيير الزيت، تكاليف الإصلاح، وإحصاءات تكلفة الكيلومتر. يعمل التطبيق دون اتصال بالإنترنت بالكامل — بلا حسابات، بلا صلاحية شبكة، بلا تتبّع. كل البيانات محفوظة في قاعدة بيانات Room محلية على الجهاز.
 
-| | |
+| البند | القيمة |
 |---|---|
 | **الحزمة** | `com.oiltracker.app` |
 | **الإصدار** | 2.2.0 (versionCode 4) |
