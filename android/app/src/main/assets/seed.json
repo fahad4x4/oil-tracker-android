@@ -1,0 +1,114 @@
+{
+  "car": {
+    "name": "Patrol",
+    "currentMileage": 133929,
+    "intervalKm": 5000,
+    "reminderMonths": 3
+  },
+  "records": [
+    {
+      "id": "6306a593-c81a-49a5-90ef-886f365869e7",
+      "carName": "Patrol",
+      "mileage": 102812,
+      "oilType": "إيفرست 20w50 SL + فلاتر",
+      "oilBrand": "إيفرست",
+      "changeDate": "2024-08-07",
+      "nextChangeDate": "2024-10-07",
+      "cost": 110.0,
+      "serviceLocation": "",
+      "notes": "",
+      "distanceFromLast": 0
+    },
+    {
+      "id": "f1ba395e-1afa-4c8e-bc3c-34e094a89188",
+      "carName": "Patrol",
+      "mileage": 108414,
+      "oilType": "بترومين ألترا 7 20w50 SL",
+      "oilBrand": "بترومين",
+      "changeDate": "2024-09-09",
+      "nextChangeDate": "2024-11-09",
+      "cost": 85.0,
+      "serviceLocation": "",
+      "notes": "",
+      "distanceFromLast": 5602
+    },
+    {
+      "id": "7b8e2e00-ee9f-40b4-8dc2-1c3324b7c24b",
+      "carName": "Patrol",
+      "mileage": 113908,
+      "oilType": "إيفرست 20w50 SL",
+      "oilBrand": "إيفرست",
+      "changeDate": "2024-11-06",
+      "nextChangeDate": "2025-01-06",
+      "cost": 95.0,
+      "serviceLocation": "",
+      "notes": "",
+      "distanceFromLast": 5494
+    },
+    {
+      "id": "5706adb4-ea5d-424c-8ab5-0299e7502cd5",
+      "carName": "Patrol",
+      "mileage": 119846,
+      "oilType": "كاسترول 10w40 + فلتر",
+      "oilBrand": "كاسترول",
+      "changeDate": "2025-01-11",
+      "nextChangeDate": "2025-04-11",
+      "cost": 120.0,
+      "serviceLocation": "",
+      "notes": "",
+      "distanceFromLast": 5938
+    },
+    {
+      "id": "1dda0e17-ccba-4098-9a5c-a31f38dcf80b",
+      "carName": "Patrol",
+      "mileage": 121542,
+      "oilType": "10w30",
+      "oilBrand": "كاسترول",
+      "changeDate": "2025-08-02",
+      "nextChangeDate": "2025-11-02",
+      "cost": 120.0,
+      "serviceLocation": "ثادق",
+      "notes": "",
+      "distanceFromLast": 1696
+    },
+    {
+      "id": "dbe7e384-1139-47e2-8555-b39ac4e67c76",
+      "carName": "Patrol",
+      "mileage": 123929,
+      "oilType": "10w 40",
+      "oilBrand": "كاسترول",
+      "changeDate": "2025-09-14",
+      "nextChangeDate": "2025-12-14",
+      "cost": 189.0,
+      "serviceLocation": "محطة الحارثي",
+      "notes": "بدون فلتر ٧ علب",
+      "distanceFromLast": 2387
+    },
+    {
+      "id": "19ea350d-f1eb-49ec-8ef9-7d883b5d5a66",
+      "carName": "Patrol",
+      "mileage": 129742,
+      "oilType": "20/40",
+      "oilBrand": "",
+      "changeDate": "2026-07-16",
+      "nextChangeDate": "2026-10-16",
+      "cost": 158.0,
+      "serviceLocation": "بوضه",
+      "notes": "",
+      "distanceFromLast": 5813
+    },
+    {
+      "id": "64f8cfc3-0265-413d-a710-04d7c9c4d8ba",
+      "carName": "Patrol",
+      "mileage": 133929,
+      "oilType": "20W-50",
+      "oilBrand": "أخرى",
+      "changeDate": "2026-10-22",
+      "nextChangeDate": "2027-01-22",
+      "cost": 185.0,
+      "serviceLocation": "ثادق",
+      "notes": "مع فلتر",
+      "distanceFromLast": 4187
+    }
+  ]
+}

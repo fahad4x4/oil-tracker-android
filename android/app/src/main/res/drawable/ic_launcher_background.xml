@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Diagonal brand gradient, full bleed so launcher masks crop it cleanly. -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:startColor="#2E9BFF"
+                android:endColor="#06348C" />
+        </aapt:attr>
+    </path>
+
+    <!-- Ambient light: soft highlight top-start, soft shade bottom-end. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.075"
+        android:pathData="M26,22 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" />
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.06"
+        android:pathData="M94,96 m-32,0 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0" />
+</vector>

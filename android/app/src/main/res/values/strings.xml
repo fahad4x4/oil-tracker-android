@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مراقب الزيت</string>
+
+    <!-- Navigation -->
+    <string name="tab_dashboard">الرئيسية</string>
+    <string name="tab_records">الزيت</string>
+    <string name="tab_repairs">الإصلاحات</string>
+    <string name="tab_stats">الإحصاءات</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting_morning">صباح الخير</string>
+    <string name="dashboard_greeting_evening">مساء الخير</string>
+    <string name="dashboard_greeting_named">%1$s، %2$s</string>
+    <string name="dashboard_odometer">العداد الحالي</string>
+    <string name="dashboard_next_change">التغيير القادم</string>
+    <string name="dashboard_remaining_km">باقي %1$s كم</string>
+    <string name="dashboard_remaining_days">باقي %1$s يوم</string>
+    <string name="dashboard_total_spent">إجمالي المصروف</string>
+    <string name="dashboard_total_spent_hint">زيت %1$s • إصلاحات %2$s</string>
+    <string name="dashboard_remaining_both">باقي %1$s كم أو %2$s يوم</string>
+    <string name="dashboard_overdue_both">متجاوز %1$s كم ومتأخر %2$s يوم</string>
+    <string name="dashboard_km_value">%1$s كم</string>
+    <string name="dashboard_split_legend">زيت %1$s٪ • إصلاحات %2$s٪</string>
+    <string name="dashboard_cost_per_km">تكلفة الكيلومتر</string>
+    <string name="dashboard_this_year_spend">مصروف هذا العام</string>
+    <string name="dashboard_rial_value">%1$s ريال</string>
+    <string name="dashboard_avg_interval">متوسط الفاصل</string>
+    <string name="dashboard_changes_count">عدد التغييرات</string>
+    <string name="dashboard_no_records">لا توجد سجلات بعد</string>
+    <string name="dashboard_add_first">أضف أول تغيير زيت</string>
+    <string name="dashboard_km">كم</string>
+    <string name="dashboard_rial">ريال</string>
+    <string name="dashboard_good">جيد</string>
+    <string name="dashboard_due_soon">قريب</string>
+    <string name="dashboard_overdue">متأخر</string>
+    <string name="dashboard_unknown">غير محدد</string>
+    <string name="dashboard_new_change">تغيير جديد</string>
+
+    <!-- Records -->
+    <string name="records_title">الزيت</string>
+    <string name="records_search">ابحث عن سيارة أو زيت أو مكان</string>
+    <string name="records_filter_all">الكل</string>
+    <string name="records_count">%1$s سجل</string>
+    <string name="records_total_cost">إجمالي تكلفة الزيت</string>
+    <string name="records_total_parts">%1$s سجل • متوسط %2$s ريال</string>
+    <string name="records_empty_title">لا توجد سجلات</string>
+    <string name="records_empty_subtitle">ابدأ بإضافة أول تغيير زيت لسيارتك</string>
+    <string name="records_delete_title">حذف السجل؟</string>
+    <string name="records_delete_message">لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="records_year">سنة %1$s</string>
+    <string name="records_no_results">لا توجد نتائج مطابقة</string>
+    <string name="records_clear_filters">مسح التصفية</string>
+
+    <!-- Add / Edit -->
+    <string name="edit_title_new">تغيير جديد</string>
+    <string name="edit_title_edit">تعديل السجل</string>
+    <string name="edit_section_details">التفاصيل</string>
+    <string name="edit_section_cost">التكلفة والمكان</string>
+    <string name="edit_section_notes">ملاحظات</string>
+    <string name="edit_date">التاريخ</string>
+    <string name="edit_mileage">قراءة العداد</string>
+    <string name="edit_oil_type">نوع الزيت</string>
+    <string name="edit_oil_brand">الماركة</string>
+    <string name="edit_cost">التكلفة (ريال)</string>
+    <string name="edit_location">مكان الخدمة</string>
+    <string name="edit_notes">ملاحظات إضافية</string>
+    <string name="edit_filter_changed">تم تغيير الفلتر</string>
+    <string name="edit_previous_mileage">آخر قراءة: %1$s كم</string>
+    <string name="edit_distance_from_last">المسافة من آخر تغيير</string>
+    <string name="edit_distance_value">%1$s كم</string>
+    <string name="edit_save">حفظ</string>
+    <string name="edit_saving">جارٍ الحفظ…</string>
+    <string name="edit_error_required">يرجى ملء الحقول المطلوبة</string>
+    <string name="edit_error_mileage">قراءة العداد يجب أن تكون أكبر من آخر قراءة (%1$s كم)</string>
+    <string name="edit_error_date_future">لا يمكن اختيار تاريخ مستقبلي</string>
+    <string name="edit_brand_none">غير محدد</string>
+    <string name="edit_ok">حسناً</string>
+    <string name="edit_oil_hint">مثال: كاسترول 10w40 + فلتر</string>
+
+    <!-- Repairs -->
+    <string name="repairs_title">الإصلاحات</string>
+    <string name="repairs_count">%1$s إصلاح</string>
+    <string name="repairs_search">ابحث عن نوع إصلاح أو ورشة</string>
+    <string name="repairs_empty_title">لا توجد إصلاحات</string>
+    <string name="repairs_empty_subtitle">سجّل أول إصلاح لسيارتك</string>
+    <string name="repairs_add">إصلاح جديد</string>
+    <string name="repairs_total_cost">إجمالي تكلفة الإصلاحات</string>
+    <string name="repairs_parts_total">القطع</string>
+    <string name="repairs_labor_total">شغل اليد</string>
+    <string name="repairs_delete_title">حذف الإصلاح؟</string>
+    <string name="repairs_delete_message">لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="repairs_year">سنة %1$s</string>
+    <string name="repairs_no_results">لا توجد نتائج مطابقة</string>
+    <string name="repairs_parts_short">قطع %1$s</string>
+    <string name="repairs_labor_short">يد %1$s</string>
+
+    <!-- Repair edit -->
+    <string name="repair_edit_title_new">إصلاح جديد</string>
+    <string name="repair_edit_title_edit">تعديل الإصلاح</string>
+    <string name="repair_edit_section_details">تفاصيل الإصلاح</string>
+    <string name="repair_edit_section_costs">التكاليف</string>
+    <string name="repair_edit_date">تاريخ الإصلاح</string>
+    <string name="repair_edit_type">نوع الإصلاح</string>
+    <string name="repair_edit_type_hint">مثال: فرامل أمامية</string>
+    <string name="repair_edit_parts_cost">سعر القطع (ريال)</string>
+    <string name="repair_edit_labor_cost">سعر شغل اليد (ريال)</string>
+    <string name="repair_edit_total">إجمالي التكلفة</string>
+    <string name="repair_edit_location">الورشة / الموقع</string>
+    <string name="repair_edit_mileage">قراءة العداد (اختياري)</string>
+    <string name="repair_edit_notes">ملاحظات</string>
+    <string name="repair_edit_notes_hint">مثال: تغيير فحمات أمامية وخرط هوبات</string>
+    <string name="repair_edit_save">حفظ</string>
+    <string name="repair_edit_saving">جارٍ الحفظ…</string>
+    <string name="repair_edit_error_type">يرجى إدخال نوع الإصلاح</string>
+    <string name="repair_edit_error_cost">أدخل سعر القطع أو سعر شغل اليد</string>
+    <string name="repair_edit_error_date_future">لا يمكن اختيار تاريخ مستقبلي</string>
+    <string name="repair_edit_error_mileage">قراءة العداد غير صحيحة</string>
+
+    <!-- Dashboard repairs -->
+
+    <!-- Statistics -->
+    <string name="stats_title">الإحصاءات</string>
+    <string name="stats_overview">نظرة عامة</string>
+    <string name="stats_costs">التكاليف</string>
+    <string name="stats_distances">المسافات</string>
+    <string name="stats_total_cost">إجمالي التكلفة</string>
+    <string name="stats_avg_cost">متوسط التكلفة</string>
+    <string name="stats_total_changes">عدد التغييرات</string>
+    <string name="stats_total_distance">إجمالي المسافة</string>
+    <string name="stats_avg_interval">متوسط الفاصل</string>
+    <string name="stats_cost_per_km">تكلفة الكيلومتر</string>
+    <string name="stats_last_interval">آخر فاصل</string>
+    <string name="stats_this_year">هذا العام</string>
+    <string name="stats_brands">الماركات الأكثر استخدامًا</string>
+    <string name="stats_locations">أماكن الخدمة</string>
+    <string name="stats_cost_chart">تكلفة كل تغيير</string>
+    <string name="stats_interval_chart">المسافة بين التغييرات</string>
+    <string name="stats_no_data">لا توجد بيانات كافية بعد</string>
+    <string name="stats_avg_days">متوسط المدة</string>
+    <string name="stats_highest_cost">أعلى تكلفة</string>
+    <string name="stats_lowest_cost">أقل تكلفة</string>
+    <string name="stats_repairs">الإصلاحات</string>
+    <string name="stats_repairs_count">عدد الإصلاحات</string>
+    <string name="stats_repairs_total">إجمالي تكلفة الإصلاحات</string>
+    <string name="stats_repairs_parts">تكلفة القطع</string>
+    <string name="stats_repairs_labor">شغل اليد</string>
+    <string name="stats_repairs_avg">متوسط الإصلاح</string>
+    <string name="stats_repairs_types">أنواع الإصلاحات</string>
+    <string name="stats_repairs_chart">تكلفة كل إصلاح</string>
+    <string name="stats_repairs_this_year">إصلاحات هذا العام</string>
+    <string name="stats_no_repairs">لا توجد إصلاحات مسجلة بعد</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_car_section">السيارة</string>
+    <string name="settings_owner_name">الاسم</string>
+    <string name="settings_car_name">اسم السيارة</string>
+    <string name="settings_current_mileage">العداد الحالي</string>
+    <string name="settings_interval">فاصل التغيير (كم)</string>
+    <string name="settings_reminder_months">تذكير بعد (أشهر)</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_data">البيانات</string>
+    <string name="settings_export">تصدير نسخة احتياطية</string>
+    <string name="settings_import">استيراد نسخة احتياطية</string>
+    <string name="settings_clear">حذف جميع السجلات</string>
+    <string name="settings_clear_title">حذف جميع السجلات؟</string>
+    <string name="settings_clear_message">سيتم حذف كل سجلات تغيير الزيت وكل الإصلاحات نهائيًا. لا يمكن التراجع.</string>
+    <string name="settings_clear_confirm">حذف الكل</string>
+    <string name="settings_cleared">تم حذف جميع السجلات</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_version">الإصدار</string>
+    <string name="settings_about_text">تطبيق شخصي لمتابعة تغييرات زيت المحرك، مبني بـ Kotlin وJetpack Compose.</string>
+    <string name="settings_saved">تم الحفظ</string>
+    <string name="settings_export_success">تم تصدير النسخة الاحتياطية</string>
+    <string name="settings_export_error">فشل التصدير</string>
+    <string name="settings_import_success">تم استيراد %1$s سجل</string>
+    <string name="settings_import_error">فشل الاستيراد: الملف غير صالح</string>
+    <string name="settings_import_confirm_title">استيراد البيانات؟</string>
+    <string name="settings_import_confirm_message">سيتم استبدال جميع السجلات الحالية بالبيانات المستوردة.</string>
+    <string name="settings_import_confirm">استيراد</string>
+    <string name="settings_counts">%1$s سجل زيت • %2$s إصلاح</string>
+    <string name="settings_interval_hint">متوسطك الفعلي حوالي %1$s كم</string>
+    <string name="settings_backup_note">يشمل التصدير السيارة وكل السجلات والإعدادات.</string>
+
+    <!-- Common -->
+    <string name="common_back">رجوع</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_edit">تعديل</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_error">حدث خطأ</string>
+    <string name="common_more">المزيد</string>
+    <string name="common_close">إغلاق</string>
+</resources>
