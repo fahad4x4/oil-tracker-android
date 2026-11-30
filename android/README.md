@@ -128,7 +128,9 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 ## التوقيع
 
 - ملف المفتاح: `keystore/oiltracker-release.jks`
-- بيانات التوقيع: `keystore.properties` (كلمة المرور محفوظة محليًا)
+- بيانات التوقيع: `keystore.properties` في جذر مجلد `android/` (كلمة المرور محفوظة محليًا)
+- نقطة انطلاق: انسخ القالب `keystore.properties.example` الموجود في نفس المجلد
+- الملفات الثلاثة (`*.jks` و`keystore.properties`) مستثناة في `.gitignore` ولا تُرفع للمستودع
 - الخوارزمية: RSA 4096
 - **احتفظ بهذين الملفين.** بدونهما لن تستطيع تحديث التطبيق لاحقًا دون إزالته أولًا.
 
