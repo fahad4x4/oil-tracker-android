@@ -8,7 +8,7 @@
   <img alt="minSdk" src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white">
   <img alt="targetSdk" src="https://img.shields.io/badge/targetSdk-35-3DDC84?logo=android&logoColor=white">
   <img alt="Version" src="https://img.shields.io/badge/version-2.2.0-1E88E5">
-  <img alt="License" src="https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
 [English](#english) · [العربية](#العربية)
@@ -124,14 +124,20 @@ Ready-built, signed APKs are published under [Releases](https://github.com/fahad
 
 ### Security notes
 
-- `*.jks`, `*.keystore`, `keystore.properties`, and `local.properties` are excluded via `.gitignore`.
+- `*.jks`, `*.keystore`, `keystore.properties`, and `local.properties` are excluded via `.gitignore`, at any depth — the signing key is **not** in this repository and never will be.
+- The APKs published under Releases are signed with a private key that stays offline. Publishing an APK exposes only the public certificate (every Android app does this); it does not allow anyone to sign an update for your installed users.
 - Build output (`.gradle/`, `build/`, `.kotlin/`), distribution binaries (`*.apk`, `*.aab`, `*.zip`), and screenshots are excluded.
 - The app requests no network permission and stores everything locally.
 - Backups are plain JSON; treat exported files as private data.
 
 ### License
 
-All rights reserved. The source is published for reference and review only; redistribution or publishing modified builds requires permission.
+Released under the **MIT License** — see [LICENSE](LICENSE). You may use, modify, and redistribute this code, including commercially, as long as the copyright notice is kept.
+
+Two things the license does **not** give you:
+
+- **The signing key.** The release keystore and its passwords are not part of this repository and will never be published. A fork must be signed with its own key, which Android treats as a different app — it installs alongside the official build and cannot update it.
+- **The app identity.** The name *مراقب الزيت / Oil Tracker* and its icons identify this project; forks should ship under a different name and icon.
 
 ---
 
@@ -249,12 +255,18 @@ git check-ignore -v android/keystore.properties
 
 ### ملاحظات الأمان
 
-- الملفات `*.jks` و`*.keystore` و`keystore.properties` و`local.properties` مستثناة عبر `.gitignore`.
+- الملفات `*.jks` و`*.keystore` و`keystore.properties` و`local.properties` مستثناة عبر `.gitignore` في أي مستوى من الشجرة — **مفتاح التوقيع ليس في هذا المستودع ولن يكون**.
+- ملفات APK المنشورة في قسم الإصدارات موقّعة بمفتاح خاص يبقى بعيداً عن الشبكة. نشر ملف APK يكشف الشهادة العامة فقط (وهو ما يفعله كل تطبيق أندرويد)، ولا يمكّن أحداً من توقيع تحديث لمستخدميك المثبَّتين.
 - مخرجات البناء (`.gradle/`، `build/`، `.kotlin/`) وملفات التوزيع (`*.apk`، `*.aab`، `*.zip`) ولقطات الشاشة مستثناة أيضاً.
 - التطبيق لا يطلب صلاحية الشبكة ويحفظ كل شيء محلياً على الجهاز.
 - النسخ الاحتياطية بصيغة JSON عادية؛ تعامل مع الملفات المصدَّرة كبيانات خاصة.
 
 ### الترخيص
 
-جميع الحقوق محفوظة. الكود منشور للرجوع والمراجعة فقط، ولا يُسمح بإعادة التوزيع أو نشر نسخ معدّلة دون إذن.
+منشور تحت **ترخيص MIT** — انظر ملف [LICENSE](LICENSE). يمكنك الاستخدام والتعديل وإعادة التوزيع، بما في ذلك الاستخدام التجاري، شرط الإبقاء على إشعار حقوق النشر.
+
+لكن الترخيص **لا يمنحك** شيئين:
+
+- **مفتاح التوقيع.** مخزن مفاتيح الإصدار وكلماته ليسا جزءاً من هذا المستودع ولن يُنشرا أبداً. أي نسخة متفرّعة يجب توقيعها بمفتاح خاص بها، وهذا يعني أن أندرويد يعاملها كتطبيق مختلف: تُثبَّت بجانب النسخة الرسمية ولا تستطيع تحديثها.
+- **هوية التطبيق.** اسم *مراقب الزيت / Oil Tracker* وأيقوناته تُميّز هذا المشروع؛ على النسخ المتفرّعة أن تظهر باسم وأيقونة مختلفين.
 
